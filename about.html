@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Profil - Sekolah Globe National Plus 3 Batam</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-wrapper">
+      <div class="logo">
+        <img src="wow.png" alt="Logo SMK" />
+      </div>
+      <h1 class="school-title">Sekolah Globe National Plus 3 Batam</h1>
+      <nav class="main-nav">
+        <a href="i
+        ndex.html">Beranda</a>
+        <a href="about.html">Profil</a>
+        <div class="dropdown">
+          <a href="#">Jenjang ▼</a>
+          <div class="dropdown-content">
+            <a href="kb.html">KB</a>
+            <a href="tk.html">TK</a>
+            <a href="sd.html">SD</a>
+            <a href="smp.html">SMP</a>
+            <a href="sma.html">SMA</a>
+            <a href="smk.html">SMK</a>
+          </div>
+        </div>
+        <a href="contact.html">Kontak</a>
+        <a href="guru.html">Guru</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="hero.jpg" alt="Hero Profil">
+    <div class="hero-text">
+      <h2>Profil Sekolah</h2>
+      <p>SMK Globe National Plus Batam, berdiri sejak 2023 dan berkembang sebagai pusat pendidikan teknologi.</p>
+    </div>
+  </section>
+
+  <main>
+    <section style="padding: 50px 20px; background-color: #f2f2f2;">
+      <div style="max-width: 900px; margin: auto; text-align: center;">
+        <section class="content">
+          <h2>About us</h2>
+          <p>Ngoding Bukan Untuk Ditakuti, Tapi Untuk Ditaklukan.</p>
+        </section>
+      </div>
+    </section>
+    
+    <section
+      style="background-color: #eaf4ff; padding: 40px 20px; text-align: center"
+    >
+      <h2>Fakta Singkat Sekolah</h2>
+      <div
+        style="display: flex; justify-content: space-around; flex-wrap: wrap"
+      >
+        <div>
+          <h3 class="count" data-target="1350">0</h3>
+          <p>Siswa Aktif</p>
+        </div>
+        <div>
+          <h3 class="count" data-target="980">0</h3>
+          <p>Lulusan</p>
+        </div>
+        <div>
+          <h3 class="count" data-target="820">0</h3>
+          <p>Guru & Staff</p>
+        </div>
+        <div>
+          <h3 class="count" data-target="910">0</h3>
+          <p>Prestasi</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- VISI MISI -->
+    <section style="padding: 30px;">
+      <h2>Visi & Misi Sekolah</h2>
+      
+      <button onclick="togglePanel('visi')">Lihat Visi</button>
+      <div id="visi" style="display:none; margin-top: 10px;">
+        <p>Mendorong kreativitas dan inovasi siswa dalam menciptakan produk perangkat lunak yang bermanfaat</p>
+      </div>
+      
+      <button onclick="togglePanel('misi')">Lihat Misi</button>
+      <div id="misi" style="display:none; margin-top: 10px;">
+        <ul>
+          <li>Meningkatkan kompetensi siswa di bidang teknologi.</li>
+          <li>Menanamkan karakter dan etika kerja.</li>
+          <li>Mewujudkan link and match dengan dunia industri.</li>
+        </ul>
+      </div>
+    </section>
+    
+    <script>
+      function togglePanel(id) {
+        const panel = document.getElementById(id);
+        panel.style.display = panel.style.display === "none" ? "block" : "none";
+      }
+    </script>
+    
+
+<!-- KEUNGGULAN RPL -->
+<section class="content" style="padding: 30px;">
+  <h2>Keunggulan Jurusan RPL</h2>
+  <ul style="line-height: 1.8;">
+    <li>Membuat aplikasi web dan mobile.</li>
+    <li>Praktek langsung menggunakan software profesional.</li>
+    <li>Magang di perusahaan IT mitra sekolah.</li>
+    <li>Dukungan untuk lomba teknologi tingkat kota hingga nasional.</li>
+  </ul>
+</section>
+
+<!-- KATA MOTIVASI -->
+<section class="gallery">
+  <h2>RPL Showcase</h2>
+  <p style="text-align: center; color: #555; margin-bottom: 30px;">
+    Menampilkan karya dan aktivitas siswa jurusan Rekayasa Perangkat Lunak seperti pemrograman, desain, dan project presentasi.
+  </p>
+  <div class="gallery-container">
+    <img src="smt.jpg" alt="Proyek Siswa">
+    <img src="afk.jpg" alt="Kegiatan Praktikum RPL">
+    <img src="afk1.jpg" alt="Presentasi Proyek">
+    <img src="afk2.jpg" alt="Pengembangan Aplikasi">
+    <img src="afk4.jpg" alt="Pengembangan Aplikasi">
+  </div>
+</section>
+
+<section style="padding: 40px 20px; background-color: #f2f9ff;">
+  <h2>Testimoni Alumni</h2>
+  <div id="testimonial-slider" style="max-width: 600px; margin: auto;">
+    <blockquote class="testimonial" style="display: none;">"Saya sangat terbantu dengan pembelajaran di SMK ini!" <br> - Sarah</blockquote>
+    <blockquote class="testimonial" style="display: none;">"Fasilitas dan guru sangat mendukung perkembangan saya." <br> - Budi</blockquote>
+    <blockquote class="testimonial" style="display: none;">"Sekolah terkeren yang pernah ada." <br> - Danial</blockquote>
+    <blockquote class="testimonial" style="display: none;">"Saya sangat bangga belajar di sekolah ini." <br> - sarah</blockquote>
+    <blockquote class="testimonial" style="display: block;">"Magang dan pengalaman langsung di lapangan membuat saya percaya diri." <br> - Andi</blockquote>
+  </div>
+</section>
+
+<script>
+  const testimonials = document.querySelectorAll(".testimonial");
+  let index = 0;
+
+  setInterval(() => {
+    testimonials[index].style.display = "none";
+    index = (index + 1) % testimonials.length;
+    testimonials[index].style.display = "block";
+  }, 4000);
+</script>
+
+
+
+<section class="content" style="background-color: #002f5f; color: white; padding: 30px; text-align: center;">
+  <h3>"Coding bukan soal siapa yang paling jenius, tapi siapa yang tidak menyerah."</h3>
+</section>
+
+  </main>
+
+  <section class="content" style="text-align: center;">
+    <a href="brosur-smk.pdf" download class="button">Unduh Brosur Sekolah</a>
+  </section>
+  
+  <section style="padding: 40px 20px; background-color: #fdfdfd; text-align: center;">
+    <h2>Video kegiatan Sekolah</h2>
+    <p>Yuk lihat suasana belajar dan kegiatan siswa di SMK Globe!</p>
+    <video controls style="width: 90%; max-width: 700px; margin-top: 20px;">
+      <source src="kece4.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video.
+    </video>
+  </section>
+  
+
+  <footer>
+    <p>&copy; 2025 Sekolah Globe National Plus 3 Batam</p>
+  </footer>
+
+  <script>
+    const counters = document.querySelectorAll('.count');
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+        const increment = target / 100;
+  
+        if(count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(updateCount, 30);
+        } else {
+          counter.innerText = target;
+        }
+      };
+      updateCount();
+    });
+  </script>
+  
+</body>
+</html>
+

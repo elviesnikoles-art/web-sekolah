@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>KB - Globe National Plus Batam</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f7f7;
+    }
+
+    header {
+      background: #004aad;
+      color: white;
+      padding: 15px 0;
+    }
+
+    .header-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+      width: 80px;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .school-title {
+      font-size: 1.5em;
+      margin: 0;
+    }
+
+    .main-nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: white;
+      min-width: 120px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: #004aad;
+      padding: 10px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ddd;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .level-gallery {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 1000px;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(3,05);
+    }
+
+    footer {
+      background: #004aad;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-wrapper">
+      <div class="logo">
+        <img src="wow.png" alt="Logo SMK" />
+      </div>
+      <h1 class="school-title">KB Globe National Plus 3 Batam</h1>
+      <nav class="main-nav">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Profil</a>
+        <div class="dropdown">
+          <a href="#">Jenjang ▼</a>
+          <div class="dropdown-content">
+            <a href="kb.html">KB</a>
+            <a href="tk.html">TK</a>
+            <a href="sd.html">SD</a>
+            <a href="smp.html">SMP</a>
+            <a href="sma.html">SMA</a>
+            <a href="smk.html">SMK</a>
+          </div>
+        </div>
+        <a href="contact.html">Kontak</a>
+        <a href="guru.html">Guru</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Kegiatan KB</h2>
+    <p>Kegiatan anak kb di sekolah globe nasional plus 3.</p>
+  </section>
+
+  <section class="level-gallery">
+    <h3>Galeri Kegiatan</h3>
+    <div class="gallery-grid">
+      <img src="ror1.jpeg" alt="Kegiatan 1">
+      <img src="ror3.jpeg" alt="Kegiatan 2">
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sekolah Globe National Plus 3 Batam</p>
+  </footer>
+</body>
+</html>

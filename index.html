@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta name="description" content="Website resmi SMK Globe National Plus 3 Batam. Informasi profil sekolah, kontak, guru, dan jurusan.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Beranda - Sekolah Globe National Plus 3 Batam</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    html { scroll-behavior: smooth; } 
+    body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; }
+
+    header {
+      background: #002f5f; 
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    
+    .header-wrapper { display: flex; align-items: center; gap: 15px; }
+    .logo img { height: 50px; }
+    .school-title { font-size: 20px; font-weight: 600; }
+    .main-nav a {
+      color: white; text-decoration: none; margin: 0 10px; font-weight: 500;
+    }
+    .main-nav a:hover { text-decoration: underline; }
+    .dropdown { display: inline-block; position: relative; }
+    .dropdown-content {
+      display: none; position: absolute; background: #fff; color: #333; min-width: 120px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2); z-index: 99;
+    }
+    .dropdown-content a {
+      display: block; padding: 10px; color: #002f5f; text-decoration: none;
+    }
+    .dropdown:hover .dropdown-content { display: block; }
+
+    /* Hero section */
+    .hero { position: relative; text-align: center; color: white; }
+    .hero img { width: 100%; height: 400px; object-fit: cover; filter: brightness(60%); }
+    .hero-text {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    }
+    .hero-text h2 { font-size: 36px; margin: 0; }
+
+    /* Tulisan bergerak */
+    .running-text {
+      overflow: hidden;
+      white-space: nowrap;
+      box-sizing: border-box;
+      animation: running 12s linear infinite;
+      font-size: 20px;
+      color: #ffd700;
+      font-weight: bold;
+      text-shadow: 1px 1px 2px #000;
+    }
+    @keyframes running {
+      from { transform: translateX(100%); }
+      to { transform: translateX(-100%); }
+    }
+
+    /* Gallery */
+    .gallery { padding: 40px 20px; text-align: center; }
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .gallery-container img {
+      width: 100%; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    footer {
+      background: #002f5f; color: white; text-align: center; padding: 20px;
+      margin-top: 40px;
+    }
+    .social-icons a {
+      color: white; margin: 0 10px; font-size: 20px;
+    }
+    .social-icons a:hover { color: #ffd700; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header-wrapper">
+      <div class="logo"><img src="wow.png" alt="Logo SMK"></div>
+      <h1 class="school-title">Sekolah Globe National Plus 3 Batam</h1>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Beranda</a>
+      <a href="about.html">Profil</a>
+      <div class="dropdown">
+        <a href="#">Jenjang ▼</a>
+        <div class="dropdown-content">
+          <a href="kb.html">KB</a>
+          <a href="tk.html">TK</a>
+          <a href="sd.html">SD</a>
+          <a href="smp.html">SMP</a>
+          <a href="sma.html">SMA</a>
+          <a href="smk.html">SMK</a>
+        </div>
+      </div>
+      <a href="contact.html">Kontak</a>
+      <a href="guru.html">Guru</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="hero.jpg" alt="Hero Image">
+    <div class="hero-text">
+      <h2>Welcome to Globe National Plus Batam</h2>
+      <div class="running-text">🌟 Membangun Generasi Unggul, Kreatif, dan Berdaya Saing Global 🌟</div>
+    </div>
+  </section>
+
+  <section style="padding: 50px 20px; background-color: #f2f2f2; text-align: center;">
+    <div style="max-width: 900px; margin: auto;">
+      <h2 style="color: #002f5f;">About Globe National Plus Batam</h2>  
+      <p style="font-size: 16px; line-height: 1.8; color: #333;">
+        SMK Globe National Plus 3 Batam adalah sekolah kejuruan yang fokus pada pengembangan keterampilan abad ke-21.
+        Kami menawarkan program keahlian khusus di bidang Rekayasa Perangkat Lunak.
+      </p>
+      <p style="font-size: 16px; line-height: 1.8; color: #333;">
+        Dengan dukungan guru profesional, fasilitas lengkap, dan beragam kegiatan ekstrakurikuler, 
+        kami berkomitmen mencetak lulusan yang kompeten, berkarakter kuat, dan siap kerja.
+      </p>
+    </div>
+  </section>
+      
+  <section class="gallery">
+    <h2>School Activities</h2>
+    <div class="gallery-container">
+      <img src="1.png" alt="Flag Ceremony">
+      <img src="2.png" alt="Scout Camp">
+      <img src="3.png" alt="Outing Class">
+      <img src="4.JPG" alt="Study">
+      <img src="5.JPG" alt="Flag Ceremony">
+      <img src="6.JPG" alt="Scout Camp">
+      <img src="7.JPG" alt="Outing Class">
+      <img src="8.JPG" alt="Scout Camp">
+      <img src="9.JPG" alt="Outing Class">
+      <img src="10.JPG" alt="Study">
+      <img src="11.JPG" alt="Study">
+      <img src="12.JPG" alt="Study">
+    </div>
+  </section>
+
+  <section class="achievements" style="padding: 40px; background-color: #eef5ff; text-align: center;">
+    <h2 style="color: #002f5f;">Prestasi Sekolah</h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 20px;">
+      <div style="max-width: 250px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+        <img src="prestasi1.jpg" style="width: 100%; border-radius: 8px;" alt="Juara Lomba Coding">
+        <p style="margin-top: 10px;">Juara 1 Lomba Coding Tingkat Kota 2024</p>
+      </div>
+      <div style="max-width: 250px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+        <img src="prestasi2.jpg" style="width: 100%; border-radius: 8px;" alt="Lomba Karya Ilmiah">
+        <p style="margin-top: 10px;">Finalis Lomba Karya Ilmiah Remaja 2023</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sekolah Globe National Plus 3 Batam</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+</body>
+</html>
